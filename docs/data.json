@@ -1,48 +1,7 @@
 {
- "updated": "2026-12-02T01:11+00:00",
+ "updated": "2026-12-03T06:13+00:00",
  "errors": [],
  "leads": [
-  {
-   "name": "Manx Independent Carriers",
-   "lanes": {
-    "it": [
-     "Hiring 5 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 5 roles at once, so likely growing",
-     "Hiring front-of-house or call roles: Customer Services Administrator"
-    ],
-    "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Customer Services Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "IFGL",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Senior Regulatory Compliance Specialist"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
   {
    "name": "Utmost",
    "lanes": {
@@ -87,13 +46,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -203,23 +162,6 @@
    ]
   },
   {
-   "name": "Praxis Care",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Fancy A Coffee Limited",
    "lanes": {
     "it": [
@@ -288,11 +230,11 @@
    ]
   },
   {
-   "name": "Atla Group",
+   "name": "Ambitions  Ltd",
    "lanes": {
     "signatures": [
-     "Hiring document-heavy back-office roles: Assistant Administrator - Client Risk and Review",
-     "Hiring document-heavy back-office roles: Head of Compliance and MLRO"
+     "Hiring document-heavy back-office roles: Sales Support Administrator",
+     "Hiring document-heavy back-office roles: Assistant Administrator"
     ]
    },
    "src": [
@@ -300,10 +242,11 @@
    ]
   },
   {
-   "name": "Ambitions  Ltd",
+   "name": "Atla Group",
    "lanes": {
     "signatures": [
-     "Hiring document-heavy back-office roles: Assistant Administrator"
+     "Hiring document-heavy back-office roles: Assistant Administrator - Client Risk and Review",
+     "Hiring document-heavy back-office roles: Head of Compliance and MLRO"
     ]
    },
    "src": [
@@ -333,17 +276,6 @@
    ]
   },
   {
-   "name": "Bullfinch Recruitment",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Legal Counsel"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Ramsey Crookall",
    "lanes": {
     "signatures": [
@@ -359,17 +291,6 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Legal Secretary"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Mannin Hotel",
-   "lanes": {
-    "voip": [
-     "Hiring front-of-house or call roles: Hotel Receptionist"
     ]
    },
    "src": [
