@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:13+00:00",
+ "updated": "2026-12-04T14:19+00:00",
  "errors": [],
  "leads": [
   {
@@ -36,6 +36,23 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Deputy Legal Aid Certifying Officer"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Opul",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -230,6 +247,20 @@
    ]
   },
   {
+   "name": "Apricot Investment Limited",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Receptionist and Facilities Support Administrator"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Receptionist and Facilities Support Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Ambitions  Ltd",
    "lanes": {
     "signatures": [
@@ -247,6 +278,17 @@
     "signatures": [
      "Hiring document-heavy back-office roles: Assistant Administrator - Client Risk and Review",
      "Hiring document-heavy back-office roles: Head of Compliance and MLRO"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "AFD Software Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Finance Assistant"
     ]
    },
    "src": [
@@ -287,17 +329,6 @@
    ]
   },
   {
-   "name": "Corlett Bolton & Co Limited",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Legal Secretary"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "LMS Partners",
    "lanes": {
     "signatures": [
@@ -324,17 +355,6 @@
    "lanes": {
     "it": [
      "Advertising an IT role, which can mean capacity strain: Linking Technician"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Barclays Bank PLC",
-   "lanes": {
-    "voip": [
-     "Hiring front-of-house or call roles: Customer Service Advisor"
     ]
    },
    "src": [
