@@ -1,38 +1,18 @@
 {
- "updated": "2026-12-06T15:14+00:00",
+ "updated": "2026-12-07T18:26+00:00",
  "errors": [],
  "leads": [
-  {
-   "name": "Utmost",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Trainee Accountant"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
   {
    "name": "Treasury",
    "lanes": {
     "it": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Deputy Legal Aid Certifying Officer"
@@ -216,13 +196,13 @@
    "name": "Kellas Limited",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -289,6 +269,17 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Finance Assistant"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Utmost",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Trainee Accountant"
     ]
    },
    "src": [
