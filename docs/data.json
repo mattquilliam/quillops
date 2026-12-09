@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-08T17:39+00:00",
+ "updated": "2026-12-09T19:57+00:00",
  "errors": [],
  "leads": [
+  {
+   "name": "Capital International",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing",
+     "Advertising an IT role, which can mean capacity strain: Senior IT Infrastructure Engineer",
+     "Advertising an IT role, which can mean capacity strain: IT Infrastructure Engineer"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "network": [
+     "Hiring network or infrastructure skills: Senior IT Infrastructure Engineer",
+     "Hiring network or infrastructure skills: IT Infrastructure Engineer"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "IFGL",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing",
+     "Hiring front-of-house or call roles: Head of Customer Services - Operations"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Group Legal Counsel"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
   {
    "name": "Utmost",
    "lanes": {
     "it": [
-     "Hiring 3 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 3 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Senior Administrator - Servicing",
@@ -44,7 +88,41 @@
    ]
   },
   {
+   "name": "Praxis Care",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Standard Bank Isle of Man",
+   "lanes": {
+    "it": [
+     "Hiring 10 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 10 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 10 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "New Earth Construction Ltd",
    "lanes": {
     "it": [
      "Hiring 7 roles at once, so likely growing"
@@ -71,23 +149,6 @@
     ],
     "connectivity": [
      "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "New Earth Construction Ltd",
-   "lanes": {
-    "it": [
-     "Hiring 6 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 6 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 6 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -180,23 +241,6 @@
    ]
   },
   {
-   "name": "Autism Initiatives",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Fancy A Coffee Limited",
    "lanes": {
     "it": [
@@ -274,11 +318,65 @@
    ]
   },
   {
+   "name": "James Brookman",
+   "lanes": {
+    "it": [
+     "Advertising an IT role, which can mean capacity strain: Architectural Technologist / Technician"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Manx Automobile Assistance",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Control Room Operator/Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Exceed Outsourcing Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Junior Trust & Company Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Atla Group",
    "lanes": {
     "signatures": [
-     "Hiring document-heavy back-office roles: Assistant Administrator - Client Risk and Review",
-     "Hiring document-heavy back-office roles: Head of Compliance and MLRO"
+     "Hiring document-heavy back-office roles: Accountant"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "CM Partners",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Trust & Company Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Steven Leece Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Accountant/Bookkeeper - Part time"
     ]
    },
    "src": [
