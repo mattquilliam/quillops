@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:57+00:00",
+ "updated": "2026-12-10T21:57+00:00",
  "errors": [],
  "leads": [
   {
@@ -29,14 +29,14 @@
    "name": "IFGL",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 4 roles at once, so likely growing",
+     "Hiring 3 roles at once, so likely growing",
      "Hiring front-of-house or call roles: Head of Customer Services - Operations"
     ],
     "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Group Legal Counsel"
@@ -68,26 +68,6 @@
    ]
   },
   {
-   "name": "Treasury",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Deputy Legal Aid Certifying Officer"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Praxis Care",
    "lanes": {
     "it": [
@@ -108,13 +88,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 10 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 10 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 10 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ]
    },
    "src": [
