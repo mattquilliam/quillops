@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:57+00:00",
+ "updated": "2026-12-11T22:51+00:00",
  "errors": [],
  "leads": [
   {
@@ -214,23 +214,6 @@
     ],
     "connectivity": [
      "Hiring 6 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Fancy A Coffee Limited",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
