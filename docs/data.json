@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T22:51+00:00",
+ "updated": "2026-12-12T21:33+00:00",
  "errors": [],
  "leads": [
   {
    "name": "Capital International",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing",
+     "Hiring 3 roles at once, so likely growing",
      "Advertising an IT role, which can mean capacity strain: Senior IT Infrastructure Engineer",
      "Advertising an IT role, which can mean capacity strain: IT Infrastructure Engineer"
     ],
     "voip": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "network": [
      "Hiring network or infrastructure skills: Senior IT Infrastructure Engineer",
@@ -26,20 +26,21 @@
    ]
   },
   {
-   "name": "IFGL",
+   "name": "Ambitions  Ltd",
    "lanes": {
     "it": [
-     "Hiring 3 roles at once, so likely growing"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 3 roles at once, so likely growing",
-     "Hiring front-of-house or call roles: Head of Customer Services - Operations"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "signatures": [
-     "Hiring document-heavy back-office roles: Group Legal Counsel"
+     "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant",
+     "Hiring document-heavy back-office roles: Part Time Payments Administrator",
+     "Hiring document-heavy back-office roles: Sales Support Administrator"
     ]
    },
    "src": [
@@ -68,7 +69,41 @@
    ]
   },
   {
+   "name": "Treasury",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Praxis Care",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Autism Initiatives",
    "lanes": {
     "it": [
      "Hiring 3 roles at once, so likely growing"
@@ -88,13 +123,30 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 9 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 9 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 9 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Dandara",
+   "lanes": {
+    "it": [
+     "Hiring 5 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 5 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 5 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -170,40 +222,6 @@
    ]
   },
   {
-   "name": "Nedbank Private Wealth",
-   "lanes": {
-    "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Barbary Coast West",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Paul Carey & Sons Ltd.",
    "lanes": {
     "it": [
@@ -238,16 +256,38 @@
    ]
   },
   {
-   "name": "Dandara",
+   "name": "Zurich Insurance",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Customer Services Administrator"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Customer Services Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "IFGL",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Head of Customer Services - Operations"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Group Legal Counsel"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Manx Telecom",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Advertising an IT role, which can mean capacity strain: Service Operation Centre Support Technician"
     ]
    },
    "src": [
@@ -255,13 +295,10 @@
    ]
   },
   {
-   "name": "Apricot Investment Limited",
+   "name": "Barclays Bank PLC",
    "lanes": {
     "voip": [
-     "Hiring front-of-house or call roles: Receptionist and Facilities Support Administrator"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Receptionist and Facilities Support Administrator"
+     "Hiring front-of-house or call roles: Customer Service Advisor"
     ]
    },
    "src": [
@@ -269,11 +306,10 @@
    ]
   },
   {
-   "name": "Ambitions  Ltd",
+   "name": "Beautiful Blooms",
    "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Sales Support Administrator",
-     "Hiring document-heavy back-office roles: Assistant Administrator"
+    "it": [
+     "Advertising an IT role, which can mean capacity strain: Trainee office plant maintenance technician and de"
     ]
    },
    "src": [
@@ -362,17 +398,6 @@
    "lanes": {
     "it": [
      "Advertising an IT role, which can mean capacity strain: Senior SMS software developer"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "LMS Partners",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Private Client Administrator"
     ]
    },
    "src": [
