@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:53+00:00",
+ "updated": "2026-12-15T00:30+00:00",
  "errors": [],
  "leads": [
   {
@@ -51,17 +51,16 @@
    "name": "Utmost",
    "lanes": {
     "it": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "signatures": [
-     "Hiring document-heavy back-office roles: Senior Administrator - Servicing",
-     "Hiring document-heavy back-office roles: Trainee Accountant"
+     "Hiring document-heavy back-office roles: Senior Administrator - Servicing"
     ]
    },
    "src": [
@@ -123,13 +122,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 7 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 7 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 7 roles at once, so likely growing"
     ]
    },
    "src": [
