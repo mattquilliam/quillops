@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:53+00:00",
+ "updated": "2026-12-16T16:41+00:00",
  "errors": [],
  "leads": [
   {
@@ -26,6 +26,28 @@
    ]
   },
   {
+   "name": "Zurich Insurance",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing",
+     "Advertising an IT role, which can mean capacity strain: Customer Review Technician : 6 Month Fixed Term Co"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing",
+     "Hiring front-of-house or call roles: Customer Services Administrator"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Customer Services Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Ambitions  Ltd",
    "lanes": {
     "it": [
@@ -38,9 +60,9 @@
      "Hiring 6 roles at once, so likely growing"
     ],
     "signatures": [
+     "Hiring document-heavy back-office roles: Finance Manager",
      "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant",
-     "Hiring document-heavy back-office roles: Part Time Payments Administrator",
-     "Hiring document-heavy back-office roles: Sales Support Administrator"
+     "Hiring document-heavy back-office roles: Part Time Payments Administrator"
     ]
    },
    "src": [
@@ -61,6 +83,23 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Senior Administrator - Servicing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Clear Pharmacy",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -238,20 +277,6 @@
    ]
   },
   {
-   "name": "Zurich Insurance",
-   "lanes": {
-    "voip": [
-     "Hiring front-of-house or call roles: Customer Services Administrator"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Customer Services Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "IFGL",
    "lanes": {
     "voip": [
@@ -259,6 +284,28 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Group Legal Counsel"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Corlett Bolton & Co",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Legal Secretary"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Conister Bank Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Head of Structured Finance Credit"
     ]
    },
    "src": [
