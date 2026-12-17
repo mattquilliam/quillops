@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:41+00:00",
+ "updated": "2026-12-17T12:21+00:00",
  "errors": [],
  "leads": [
   {
@@ -90,6 +90,23 @@
    ]
   },
   {
+   "name": "Standard Bank Isle of Man",
+   "lanes": {
+    "it": [
+     "Hiring 9 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 9 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 9 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Clear Pharmacy",
    "lanes": {
     "it": [
@@ -117,23 +134,6 @@
     ],
     "connectivity": [
      "Hiring 4 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Standard Bank Isle of Man",
-   "lanes": {
-    "it": [
-     "Hiring 8 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 8 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 8 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -416,17 +416,6 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Finance Assistant"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Clay Limited",
-   "lanes": {
-    "it": [
-     "Advertising an IT role, which can mean capacity strain: Senior SMS software developer"
     ]
    },
    "src": [
