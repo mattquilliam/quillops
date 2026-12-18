@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:21+00:00",
+ "updated": "2026-12-18T11:58+00:00",
  "errors": [],
  "leads": [
   {
@@ -51,18 +51,17 @@
    "name": "Ambitions  Ltd",
    "lanes": {
     "it": [
-     "Hiring 6 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 6 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 6 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Finance Manager",
-     "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant",
-     "Hiring document-heavy back-office roles: Part Time Payments Administrator"
+     "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant"
     ]
    },
    "src": [
@@ -93,13 +92,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 9 roles at once, so likely growing"
+     "Hiring 8 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -277,6 +276,18 @@
    ]
   },
   {
+   "name": "Callin Wild",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Junior Trust and Corporate Services Administrator",
+     "Hiring document-heavy back-office roles: Senior Trust and Corporate Services Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "IFGL",
    "lanes": {
     "voip": [
@@ -284,6 +295,28 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Group Legal Counsel"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Swift Accounts Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Finance Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Nedbank Private Wealth",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
     ]
    },
    "src": [
