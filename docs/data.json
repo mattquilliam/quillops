@@ -1,30 +1,7 @@
 {
- "updated": "2026-12-18T11:58+00:00",
+ "updated": "2026-12-19T11:29+00:00",
  "errors": [],
  "leads": [
-  {
-   "name": "Capital International",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing",
-     "Advertising an IT role, which can mean capacity strain: Senior IT Infrastructure Engineer",
-     "Advertising an IT role, which can mean capacity strain: IT Infrastructure Engineer"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "network": [
-     "Hiring network or infrastructure skills: Senior IT Infrastructure Engineer",
-     "Hiring network or infrastructure skills: IT Infrastructure Engineer"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
   {
    "name": "Zurich Insurance",
    "lanes": {
@@ -89,6 +66,40 @@
    ]
   },
   {
+   "name": "Treasury",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Clear Pharmacy",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
@@ -106,23 +117,6 @@
    ]
   },
   {
-   "name": "Clear Pharmacy",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Autism Initiatives",
    "lanes": {
     "it": [
@@ -133,23 +127,6 @@
     ],
     "connectivity": [
      "Hiring 4 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Treasury",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -302,6 +279,28 @@
    ]
   },
   {
+   "name": "Noventre Limited",
+   "lanes": {
+    "it": [
+     "Advertising an IT role, which can mean capacity strain: Support Engineer"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Barclays Bank PLC",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Customer Service Advisor"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Swift Accounts Limited",
    "lanes": {
     "signatures": [
@@ -357,17 +356,6 @@
    ]
   },
   {
-   "name": "Barclays Bank PLC",
-   "lanes": {
-    "voip": [
-     "Hiring front-of-house or call roles: Customer Service Advisor"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Beautiful Blooms",
    "lanes": {
     "it": [
@@ -412,43 +400,10 @@
    ]
   },
   {
-   "name": "Atla Group",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Accountant"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "CM Partners",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Trust & Company Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Steven Leece Limited",
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Accountant/Bookkeeper - Part time"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "AFD Software Limited",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Finance Assistant"
     ]
    },
    "src": [
