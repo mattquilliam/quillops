@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:29+00:00",
+ "updated": "2026-12-20T11:37+00:00",
  "errors": [],
  "leads": [
   {
@@ -103,13 +103,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 8 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -178,23 +178,6 @@
     ],
     "connectivity": [
      "Hiring 7 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Marathon Court Nursing Home",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
