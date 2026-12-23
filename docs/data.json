@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:28+00:00",
+ "updated": "2026-12-23T13:05+00:00",
  "errors": [],
  "leads": [
   {
@@ -66,6 +66,23 @@
    ]
   },
   {
+   "name": "PwC Isle of Man",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
@@ -118,23 +135,6 @@
   },
   {
    "name": "Autism Initiatives",
-   "lanes": {
-    "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Praxis Care",
    "lanes": {
     "it": [
      "Hiring 4 roles at once, so likely growing"
@@ -262,10 +262,32 @@
    ]
   },
   {
+   "name": "Suntera Global",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Senior Compliance Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Heron & Brearley Ltd",
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: HR and Payroll Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Nedbank Private Wealth",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
     ]
    },
    "src": [
@@ -317,17 +339,6 @@
    ]
   },
   {
-   "name": "Nedbank Private Wealth",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Corlett Bolton & Co",
    "lanes": {
     "signatures": [
@@ -354,17 +365,6 @@
    "lanes": {
     "it": [
      "Advertising an IT role, which can mean capacity strain: Service Operation Centre Support Technician"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Beautiful Blooms",
-   "lanes": {
-    "it": [
-     "Advertising an IT role, which can mean capacity strain: Trainee office plant maintenance technician and de"
     ]
    },
    "src": [
