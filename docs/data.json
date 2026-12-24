@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-23T13:05+00:00",
+ "updated": "2026-12-24T13:13+00:00",
  "errors": [],
  "leads": [
+  {
+   "name": "Utmost",
+   "lanes": {
+    "it": [
+     "Hiring 5 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 5 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 5 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Customer Insights Senior Administrator",
+     "Hiring document-heavy back-office roles: Administrator - Customer Support",
+     "Hiring document-heavy back-office roles: Paralegal"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
   {
    "name": "Zurich Insurance",
    "lanes": {
@@ -25,57 +47,41 @@
    ]
   },
   {
+   "name": "Nedbank Private Wealth",
+   "lanes": {
+    "it": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 4 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Cards Administrator",
+     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Ambitions  Ltd",
    "lanes": {
     "it": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 4 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Finance Manager",
      "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Utmost",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Paralegal"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "PwC Isle of Man",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -93,6 +99,43 @@
     ],
     "connectivity": [
      "Hiring 5 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Regulatory Compliance Officer"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Praxis Care",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "PwC Isle of Man",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -127,23 +170,6 @@
     ],
     "connectivity": [
      "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Autism Initiatives",
-   "lanes": {
-    "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -262,6 +288,17 @@
    ]
   },
   {
+   "name": "AFD Software Limited",
+   "lanes": {
+    "signatures": [
+     "Hiring document-heavy back-office roles: Finance Assistant (Entry-Level)"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "Suntera Global",
    "lanes": {
     "signatures": [
@@ -277,17 +314,6 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: HR and Payroll Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Nedbank Private Wealth",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
     ]
    },
    "src": [
@@ -387,17 +413,6 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Control Room Operator/Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Exceed Outsourcing Limited",
-   "lanes": {
-    "signatures": [
-     "Hiring document-heavy back-office roles: Junior Trust & Company Administrator"
     ]
    },
    "src": [
