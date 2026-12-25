@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:13+00:00",
+ "updated": "2026-12-25T13:02+00:00",
  "errors": [],
  "leads": [
   {
@@ -61,27 +61,6 @@
     "signatures": [
      "Hiring document-heavy back-office roles: Cards Administrator",
      "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Ambitions  Ltd",
-   "lanes": {
-    "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Finance Manager",
-     "Hiring document-heavy back-office roles: Part / Newly Qualified Accountant"
     ]
    },
    "src": [
@@ -170,23 +149,6 @@
     ],
     "connectivity": [
      "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Dandara",
-   "lanes": {
-    "it": [
-     "Hiring 5 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 5 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -376,10 +338,10 @@
    ]
   },
   {
-   "name": "Conister Bank Limited",
+   "name": "Ambitions  Ltd",
    "lanes": {
     "signatures": [
-     "Hiring document-heavy back-office roles: Head of Structured Finance Credit"
+     "Hiring document-heavy back-office roles: Finance Manager"
     ]
    },
    "src": [
@@ -387,10 +349,10 @@
    ]
   },
   {
-   "name": "Manx Telecom",
+   "name": "Conister Bank Limited",
    "lanes": {
-    "it": [
-     "Advertising an IT role, which can mean capacity strain: Service Operation Centre Support Technician"
+    "signatures": [
+     "Hiring document-heavy back-office roles: Head of Structured Finance Credit"
     ]
    },
    "src": [
