@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:32+00:00",
+ "updated": "2026-12-30T13:40+00:00",
  "errors": [],
  "leads": [
   {
@@ -132,23 +132,6 @@
     ],
     "connectivity": [
      "Hiring 4 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Clear Pharmacy",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
