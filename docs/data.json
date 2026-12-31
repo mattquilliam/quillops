@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:40+00:00",
+ "updated": "2026-12-31T13:53+00:00",
  "errors": [],
  "leads": [
   {
@@ -25,42 +25,20 @@
    ]
   },
   {
-   "name": "Zurich Insurance",
+   "name": "Annexio Services (IOM) Limited",
    "lanes": {
     "it": [
      "Hiring 3 roles at once, so likely growing",
-     "Advertising an IT role, which can mean capacity strain: Customer Review Technician : 6 Month Fixed Term Co"
+     "Advertising an IT role, which can mean capacity strain: Web Developer"
     ],
     "voip": [
-     "Hiring 3 roles at once, so likely growing",
-     "Hiring front-of-house or call roles: Customer Services Administrator"
+     "Hiring 3 roles at once, so likely growing"
     ],
     "connectivity": [
      "Hiring 3 roles at once, so likely growing"
     ],
     "signatures": [
-     "Hiring document-heavy back-office roles: Customer Services Administrator"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Nedbank Private Wealth",
-   "lanes": {
-    "it": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
-    ],
-    "signatures": [
-     "Hiring document-heavy back-office roles: Cards Administrator",
-     "Hiring document-heavy back-office roles: Compliance & Financial Crime Analysts (Permanent a"
+     "Hiring document-heavy back-office roles: Finance Analyst"
     ]
    },
    "src": [
@@ -71,16 +49,36 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 4 roles at once, so likely growing"
+     "Hiring 5 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Regulatory Compliance Officer"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Nedbank Private Wealth",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "signatures": [
+     "Hiring document-heavy back-office roles: Cards Administrator"
     ]
    },
    "src": [
@@ -226,6 +224,17 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Group Legal Counsel"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "G4S Secure Solutions (IOM) Limited",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Front of House Reception & Security Officer"
     ]
    },
    "src": [
