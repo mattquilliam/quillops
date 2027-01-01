@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:53+00:00",
+ "updated": "2027-01-01T14:29+00:00",
  "errors": [],
  "leads": [
   {
@@ -49,13 +49,13 @@
    "name": "Standard Bank Isle of Man",
    "lanes": {
     "it": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "voip": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "connectivity": [
-     "Hiring 5 roles at once, so likely growing"
+     "Hiring 6 roles at once, so likely growing"
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Regulatory Compliance Officer"
@@ -79,6 +79,23 @@
     ],
     "signatures": [
      "Hiring document-heavy back-office roles: Cards Administrator"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
+   "name": "Davidoke Limited",
+   "lanes": {
+    "it": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "voip": [
+     "Hiring 3 roles at once, so likely growing"
+    ],
+    "connectivity": [
+     "Hiring 3 roles at once, so likely growing"
     ]
    },
    "src": [
@@ -155,40 +172,6 @@
   },
   {
    "name": "LV Home Care IOM Limited",
-   "lanes": {
-    "it": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 3 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 3 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Paul Carey & Sons Ltd.",
-   "lanes": {
-    "it": [
-     "Hiring 6 roles at once, so likely growing"
-    ],
-    "voip": [
-     "Hiring 6 roles at once, so likely growing"
-    ],
-    "connectivity": [
-     "Hiring 6 roles at once, so likely growing"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Bonzai Limited",
    "lanes": {
     "it": [
      "Hiring 3 roles at once, so likely growing"
@@ -297,17 +280,6 @@
    ]
   },
   {
-   "name": "Barclays Bank PLC",
-   "lanes": {
-    "voip": [
-     "Hiring front-of-house or call roles: Customer Service Advisor"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
    "name": "Swift Accounts Limited",
    "lanes": {
     "signatures": [
@@ -352,6 +324,17 @@
    ]
   },
   {
+   "name": "Barclays Bank PLC",
+   "lanes": {
+    "voip": [
+     "Hiring front-of-house or call roles: Customer Service Advisor"
+    ]
+   },
+   "src": [
+    "jobs"
+   ]
+  },
+  {
    "name": "James Brookman",
    "lanes": {
     "it": [
@@ -378,28 +361,6 @@
    "lanes": {
     "signatures": [
      "Hiring document-heavy back-office roles: Accountant/Bookkeeper - Part time"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "Drainage Consultants",
-   "lanes": {
-    "it": [
-     "Advertising an IT role, which can mean capacity strain: Trainee Drainage Repair Technician"
-    ]
-   },
-   "src": [
-    "jobs"
-   ]
-  },
-  {
-   "name": "The Albion Knitting Company IOM Ltd",
-   "lanes": {
-    "it": [
-     "Advertising an IT role, which can mean capacity strain: Linking Technician"
     ]
    },
    "src": [
